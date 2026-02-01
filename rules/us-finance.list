@@ -1,0 +1,58 @@
+# US-Finance.list —— 美国金融 / DeFi / 税务 / 银行
+
+# DeFi / Crypto
+DOMAIN-SUFFIX,debank.com
+DOMAIN-SUFFIX,pendle.finance
+
+# T-Mobile Pay
+DOMAIN-SUFFIX,t-mobile.com
+DOMAIN-SUFFIX,t-mobilepay.com
+DOMAIN-SUFFIX,tmo.com
+
+# Banks
+DOMAIN-KEYWORD,bankofamerica
+DOMAIN-KEYWORD,wellsfargo
+DOMAIN-KEYWORD,chase
+DOMAIN-KEYWORD,citi
+DOMAIN-KEYWORD,capitalone
+DOMAIN-KEYWORD,pnc
+DOMAIN-KEYWORD,usbank
+DOMAIN-KEYWORD,americanexpress
+DOMAIN-KEYWORD,discover
+DOMAIN-KEYWORD,sofi
+DOMAIN-KEYWORD,truist
+
+# Payment
+DOMAIN-KEYWORD,paypal
+DOMAIN-KEYWORD,stripe
+DOMAIN-KEYWORD,squareup
+DOMAIN-KEYWORD,cash.app
+DOMAIN-KEYWORD,venmo
+DOMAIN-KEYWORD,skrill
+
+# Brokers
+DOMAIN-KEYWORD,robinhood
+DOMAIN-KEYWORD,etrade
+DOMAIN-KEYWORD,webull
+DOMAIN-KEYWORD,fidelity
+DOMAIN-KEYWORD,schwab
+DOMAIN-KEYWORD,vanguard
+DOMAIN-KEYWORD,tdameritrade
+DOMAIN-KEYWORD,merrilllynch
+DOMAIN-KEYWORD,morningstar
+
+# Crypto Exchanges
+DOMAIN-KEYWORD,coinbase
+DOMAIN-KEYWORD,kraken
+DOMAIN-KEYWORD,crypto.com
+DOMAIN-KEYWORD,gemini
+
+# Tax
+DOMAIN-SUFFIX,turbotax.com
+DOMAIN-SUFFIX,hrblock.com
+
+# Finance News
+DOMAIN-SUFFIX,bloomberg.com
+DOMAIN-SUFFIX,wsj.com
+DOMAIN-SUFFIX,marketwatch.com
+DOMAIN-SUFFIX,finance.yahoo.com

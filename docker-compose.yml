@@ -1,0 +1,47 @@
+services:
+  subconverter:
+    image: tindy2013/subconverter:latest
+    container_name: subconverter
+    platform: linux/amd64
+    restart: unless-stopped
+    ports:
+      - "25500:25500"
+    environment:
+      - TZ=Asia/Shanghai
+      # 可选：配置代理用于下载远程规则（如果需要）
+      # - HTTP_PROXY=http://user:password@proxy-host:port
+      # - HTTPS_PROXY=http://user:password@proxy-host:port
+      # - NO_PROXY=localhost,127.0.0.1,192.168.0.0/16
+    volumes:
+      - ./profiles:/base/profiles
+      - ./rules:/base/rules
+      - ./templates:/base/config
+
+  subweb:
+    image: nginx:alpine
+    container_name: subweb
+    restart: unless-stopped
+    ports:
+      - "58080:80"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+    depends_on:
+      - subweb-api
+
+  subweb-api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: subweb-api
+    restart: unless-stopped
+    ports:
+      - "58081:5000"
+    environment:
+      - TZ=Asia/Shanghai
+      - CONFIG_DIR=/app/web/config
+      - RULES_DIR=/app/web/rules
+    volumes:
+      - ./web/config:/app/web/config:ro
+      - ./web/rules:/app/web/rules:ro

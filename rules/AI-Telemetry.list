@@ -1,0 +1,14 @@
+# AI-Telemetry.list — AI Telemetry / Analytics (Internal Only)
+# Strategy: Direct (NOT exposed to UI)
+# Purpose: Allow telemetry to go direct, reduce proxy load
+# NOTE: This file is NOT blocked, just routed to DIRECT
+
+# OpenAI telemetry
+DOMAIN-SUFFIX,events.openai.com
+DOMAIN-SUFFIX,telemetry.openai.com
+
+# Anthropic telemetry
+DOMAIN-SUFFIX,events.anthropic.com
+
+# General AI analytics
+DOMAIN-SUFFIX,analytics.ai

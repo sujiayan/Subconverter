@@ -1,0 +1,18 @@
+# AI-Claude.list — Anthropic Claude
+# Strategy: AI-Claude
+# Recommended: US only (strict geo-check)
+
+# Main domains
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+
+# API endpoints
+DOMAIN-SUFFIX,api.anthropic.com
+DOMAIN-SUFFIX,console.anthropic.com
+
+# CDN / Assets
+DOMAIN-SUFFIX,claudeusercontent.com
+
+# Keyword match
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,claude

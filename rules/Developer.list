@@ -1,0 +1,77 @@
+# Developer Tools Rules
+# GitHub
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,githubapp.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,github.blog
+DOMAIN-KEYWORD,github
+
+# GitLab
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+
+# Docker
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,dockerhub.com
+DOMAIN-KEYWORD,docker
+
+# NPM / Node.js
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,nodejs.org
+
+# PyPI / Python
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,pythonhosted.org
+DOMAIN-SUFFIX,python.org
+
+# Homebrew
+DOMAIN-SUFFIX,brew.sh
+DOMAIN-SUFFIX,homebrew.bintray.com
+
+# VS Code / Microsoft Dev
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,vsassets.io
+DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vscode-cdn.net
+
+# JetBrains
+DOMAIN-SUFFIX,jetbrains.com
+DOMAIN-SUFFIX,jetbrains.space
+
+# StackOverflow
+DOMAIN-SUFFIX,stackoverflow.com
+DOMAIN-SUFFIX,stackexchange.com
+DOMAIN-SUFFIX,sstatic.net
+
+# Rust / Cargo
+DOMAIN-SUFFIX,crates.io
+DOMAIN-SUFFIX,rust-lang.org
+
+# Go
+DOMAIN-SUFFIX,golang.org
+DOMAIN-SUFFIX,go.dev
+
+# Vercel / Netlify
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel.app
+DOMAIN-SUFFIX,netlify.com
+DOMAIN-SUFFIX,netlify.app
+
+# Cloudflare Workers/Pages
+DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,pages.dev
+
+# Notion (dev notes)
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion-static.com
+
+# Linear (issue tracking)
+DOMAIN-SUFFIX,linear.app
+

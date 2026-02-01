@@ -1,0 +1,45 @@
+# Gaming CN Rules - Chinese games, DIRECT is usually better for latency
+# miHoYo (China domestic)
+DOMAIN-SUFFIX,mihoyo.com
+DOMAIN-SUFFIX,mihoyogift.com
+DOMAIN-SUFFIX,yuanshen.com
+DOMAIN-SUFFIX,ys.mihoyo.com
+DOMAIN-SUFFIX,sr.mihoyo.com
+DOMAIN-SUFFIX,bh3.com
+DOMAIN-SUFFIX,honkaiimpact3.com
+
+# NetEase Games
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,nie.netease.com
+DOMAIN-SUFFIX,uu.163.com
+DOMAIN-SUFFIX,cc.163.com
+DOMAIN-SUFFIX,xoyo.com
+DOMAIN-SUFFIX,onmyojigame.com
+DOMAIN-SUFFIX,onmyojigame.cn
+
+# Tencent Games
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,wegame.com
+DOMAIN-SUFFIX,wegame.com.cn
+DOMAIN-SUFFIX,tencentgames.com
+DOMAIN-SUFFIX,pvp.qq.com
+DOMAIN-SUFFIX,gamehelper.qq.com
+
+# Perfect World
+DOMAIN-SUFFIX,wanmei.com
+DOMAIN-SUFFIX,pwrd.com
+
+# Changyou / CYOU
+DOMAIN-SUFFIX,changyou.com
+DOMAIN-SUFFIX,cyou.com
+
+# Shanda / Snail
+DOMAIN-SUFFIX,sdo.com
+DOMAIN-SUFFIX,snail.com
+
+# Bilibili Games
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.net
+

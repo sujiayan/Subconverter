@@ -1,0 +1,24 @@
+# AI-Cursor.list — Cursor IDE Services
+# Strategy: AI-Cursor
+# Recommended: Follow your proxy preference
+# NOTE: This is ONLY for Cursor's own services
+#       Model traffic (OpenAI/Claude/Gemini) uses their respective rules
+
+# Main domains
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+
+# API / Auth
+DOMAIN-SUFFIX,api.cursor.com
+DOMAIN-SUFFIX,auth.cursor.com
+
+# Telemetry / Analytics (optional, can be DIRECT)
+DOMAIN-SUFFIX,telemetry.cursor.com
+DOMAIN-SUFFIX,analytics.cursor.com
+
+# CDN / Updates
+DOMAIN-SUFFIX,download.cursor.com
+DOMAIN-SUFFIX,updates.cursor.com
+
+# Keyword match
+DOMAIN-KEYWORD,cursor

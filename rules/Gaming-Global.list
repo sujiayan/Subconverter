@@ -1,0 +1,88 @@
+# Gaming Global Rules - Platforms that often need proxy
+# Xbox / Microsoft Gaming
+DOMAIN-SUFFIX,xbox.com
+DOMAIN-SUFFIX,xboxlive.com
+DOMAIN-SUFFIX,xbl.io
+DOMAIN-SUFFIX,gamepass.com
+DOMAIN-SUFFIX,xboxservices.com
+DOMAIN-SUFFIX,xboxab.com
+DOMAIN-SUFFIX,xboxcontent.com
+DOMAIN-KEYWORD,xbox
+
+# Blizzard / Battle.net
+DOMAIN-SUFFIX,battle.net
+DOMAIN-SUFFIX,battlenet.com
+DOMAIN-SUFFIX,battlenet.com.cn
+DOMAIN-SUFFIX,blizzard.com
+DOMAIN-SUFFIX,blizzard.cn
+DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-KEYWORD,blizzard
+DOMAIN-KEYWORD,battlenet
+
+# EA / Origin
+DOMAIN-SUFFIX,ea.com
+DOMAIN-SUFFIX,origin.com
+DOMAIN-SUFFIX,eacdn.net
+DOMAIN-SUFFIX,eamobile.com
+DOMAIN-SUFFIX,tnt-ea.com
+DOMAIN-KEYWORD,origin
+
+# Riot Games (LoL / Valorant / TFT)
+DOMAIN-SUFFIX,riotgames.com
+DOMAIN-SUFFIX,leagueoflegends.com
+DOMAIN-SUFFIX,valorant.com
+DOMAIN-SUFFIX,playvalorant.com
+DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,lolesports.com
+DOMAIN-SUFFIX,leagueoflegends.co.kr
+DOMAIN-KEYWORD,riotgames
+DOMAIN-KEYWORD,valorant
+
+# Ubisoft
+DOMAIN-SUFFIX,ubisoft.com
+DOMAIN-SUFFIX,uplay.com
+DOMAIN-SUFFIX,ubi.com
+DOMAIN-SUFFIX,ubisoftconnect.com
+
+# Rockstar Games
+DOMAIN-SUFFIX,rockstargames.com
+DOMAIN-SUFFIX,socialclub.rockstargames.com
+
+# 2K Games
+DOMAIN-SUFFIX,2k.com
+DOMAIN-SUFFIX,take2games.com
+
+# Bethesda
+DOMAIN-SUFFIX,bethesda.net
+DOMAIN-SUFFIX,bethsoft.com
+
+# CD Projekt / GOG
+DOMAIN-SUFFIX,cdprojektred.com
+DOMAIN-SUFFIX,gog.com
+DOMAIN-SUFFIX,gogalaxy.com
+
+# Square Enix
+DOMAIN-SUFFIX,square-enix.com
+DOMAIN-SUFFIX,finalfantasyxiv.com
+DOMAIN-SUFFIX,playonline.com
+
+# SEGA
+DOMAIN-SUFFIX,sega.com
+DOMAIN-SUFFIX,sega.jp
+
+# Bandai Namco
+DOMAIN-SUFFIX,bandainamcoent.com
+DOMAIN-SUFFIX,bandainamco.com
+
+# HoYoverse (international)
+DOMAIN-SUFFIX,hoyoverse.com
+DOMAIN-SUFFIX,hoyolab.com
+DOMAIN-SUFFIX,hkrpg.com
+DOMAIN-SUFFIX,starrails.com
+DOMAIN-SUFFIX,zenlesszonezero.com
+
+# Game streaming
+DOMAIN-SUFFIX,twitch.tv
+DOMAIN-SUFFIX,ttvnw.net
+DOMAIN-SUFFIX,jtvnw.net
+

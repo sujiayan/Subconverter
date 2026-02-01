@@ -1,0 +1,54 @@
+# 敏感配置文件
+docker-compose.override.yml
+.env
+*.local
+
+# 下载的规则文件（可通过脚本重新下载）
+rules/*.list
+!rules/AI-*.list
+!rules/Developer.list
+!rules/Gaming-*.list
+!rules/Social.list
+!rules/us-finance.list
+!rules/US-*.list
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 用户特定配置
+profiles/
+web/config/*.local.*
+
+# 鏈湴閮ㄧ讲鑴氭湰鍜岄厤缃?deploy.sh
+fix_pref.sh
+fix_surge.sh
+custom_profile.toml
+custom_profile.yaml
+sub-web/
+tools/

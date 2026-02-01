@@ -1,0 +1,16 @@
+# US-ID.list —— 美国身份 / 税号 / 信用报告
+
+# Government
+DOMAIN-SUFFIX,irs.gov
+DOMAIN-SUFFIX,ssa.gov
+DOMAIN-SUFFIX,secure.ssa.gov
+
+# Credit Bureaus
+DOMAIN-SUFFIX,experian.com
+DOMAIN-SUFFIX,equifax.com
+DOMAIN-SUFFIX,transunion.com
+DOMAIN-SUFFIX,annualcreditreport.com
+
+# Credit Score Services
+DOMAIN-SUFFIX,creditkarma.com
+DOMAIN-SUFFIX,creditsesame.com

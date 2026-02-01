@@ -1,0 +1,20 @@
+# AI-Gemini.list — Google Gemini / Bard / AI Studio
+# Strategy: AI-Gemini
+# Recommended: Most regions work, SG/HK/US preferred
+# NOTE: Does NOT include accounts.google.com (use existing Google strategy)
+
+# Main domains
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,aistudio.google.com
+
+# API endpoints
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,ai.google.dev
+
+# AI-specific Google domains
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+
+# Keyword (be careful, too broad)
+# DOMAIN-KEYWORD,gemini
